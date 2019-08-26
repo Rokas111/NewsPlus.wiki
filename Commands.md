@@ -1,0 +1,1 @@
+**/news** - shows all the news pages
