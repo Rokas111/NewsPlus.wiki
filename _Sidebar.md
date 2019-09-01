@@ -1,1 +1,11 @@
 # Configs
+
+[News Config](https://github.com/Rokas111/NewsPlus/wiki/News-Config)
+
+[Item Config](https://github.com/Rokas111/NewsPlus/wiki/Item-Config)
+
+[Gui Config](https://github.com/Rokas111/NewsPlus/wiki/Gui-Config)
+
+[Book Config](https://github.com/Rokas111/NewsPlus/wiki/Book-Config)
+
+[Text Config](https://github.com/Rokas111/NewsPlus/wiki/Text-Config)
