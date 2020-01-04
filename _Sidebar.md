@@ -9,3 +9,5 @@
 [Book Config](https://github.com/Rokas111/NewsPlus/wiki/Book-Config)
 
 [Text Config](https://github.com/Rokas111/NewsPlus/wiki/Text-Config)
+
+[Messages Config](https://github.com/Rokas111/NewsPlus/wiki/Messages-Config)
