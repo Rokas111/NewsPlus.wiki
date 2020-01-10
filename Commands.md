@@ -2,6 +2,10 @@
 
 ***
 
+**/news <NewsPage>** - Opens a specific news page
+
+***
+
 **/news reload** - Reloads all plugin configs
 
 ***
