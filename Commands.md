@@ -2,7 +2,7 @@
 
 ***
 
-**/news <NewsPage>** - Opens a specific news page
+**/news <News-Page>** - Opens a specific news page
 
 ***
 
