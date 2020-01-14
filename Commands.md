@@ -26,28 +26,28 @@
 
 ***
 
-**/news remove <NewsPage>** - Removes a specific news page.
+**/news remove [NewsPage]** - Removes a specific news page.
 
 ***
 
-**/news addbook <BookName>** - Adds a book that is in your hand to the books config.
+**/news addbook [BookName]** - Adds a book that is in your hand to the books config.
 
 ***
 
-**/news add <NewsPage> <ItemName> <BookName>** - Adds a news page.
+**/news add [NewsPage] [ItemName] [BookName]** - Adds a news page.
 
 ***
 
-**/news add <NewsPage> <ItemName> <GUIName>** - Adds a news page.
+**/news add [NewsPage] [ItemName] [GUIName]** - Adds a news page.
 
 ***
 
-**/news edit <NewsPage> item <ItemName>** - Edits an existing news page.
+**/news edit [NewsPage] item [ItemName]** - Edits an existing news page.
 
 ***
 
-**/news edit <NewsPage> page <BookName>** - Edits an existing news page.
+**/news edit [NewsPage] page [BookName]** - Edits an existing news page.
 
 ***
 
-**/news edit <NewsPage> page <GUIName>** - Edits an existing news page.
+**/news edit [NewsPage] page [GUIName]** - Edits an existing news page.
