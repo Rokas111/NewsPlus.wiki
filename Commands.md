@@ -34,6 +34,10 @@
 
 ***
 
+**/news additem [ItemName]** - Adds an item that is in your hand to the items config.
+
+***
+
 **/news add [NewsPage] [ItemName] [BookName]** - Adds a news page.
 
 ***
