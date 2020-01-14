@@ -21,3 +21,19 @@ Allows you to use **/news help**
 # News+.news.clearplayers
 Allows you to use **/news clearplayers**
 ***
+
+# News+.news.remove
+Allows you to use **/news remove**
+***
+
+# News+.news.addbook
+Allows you to use **/news addbook**
+***
+
+# News+.news.add
+Allows you to use **/news add**
+***
+
+# News+.news.edit
+Allows you to use **/news edit**
+***
