@@ -30,6 +30,10 @@ Allows you to use **/news remove**
 Allows you to use **/news addbook**
 ***
 
+# News+.news.additem
+Allows you to use **/news additem**
+***
+
 # News+.news.add
 Allows you to use **/news add**
 ***
