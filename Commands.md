@@ -55,3 +55,7 @@
 ***
 
 **/news edit [NewsPage] page [GUIName]** - Edits an existing news page.
+
+***
+
+**/news books** - Shows all books in the books config.
