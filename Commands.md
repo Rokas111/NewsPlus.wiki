@@ -34,7 +34,15 @@
 
 ***
 
+**/news addgui [GUIName] [GUISize] [GUITitle]** - Adds a GUI to the GUIs config.
+
+***
+
 **/news additem [ItemName]** - Adds an item that is in your hand to the items config.
+
+***
+
+**/news getitem [ItemName]** - Gives you an item from the items config.
 
 ***
 
