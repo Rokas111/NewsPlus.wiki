@@ -67,3 +67,7 @@
 ***
 
 **/news books** - Shows all books in the books config.
+
+***
+
+**/news items** - Shows all items in the items config.
