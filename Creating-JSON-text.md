@@ -12,10 +12,12 @@ Second type in `pages:` then type in the page you want to edit `1:` and then lis
 
 # Examples
 
-### In books config:
+### In JSON Config
+ config:
 
-![bookexample](https://user-images.githubusercontent.com/25646709/73098434-0c719700-3ef2-11ea-81e8-b018f2443c53.PNG)
+![jsonexample](https://user-images.githubusercontent.com/25646709/73104205-9162ad80-3efe-11ea-9a85-426ef2ba0d99.PNG)
 
 ### In-Game:
 
-![2020-01-24_21 40 49](https://user-images.githubusercontent.com/25646709/73098519-39be4500-3ef2-11ea-99a0-b2296185dd9b.png)
+![jsoningame](https://user-images.githubusercontent.com/25646709/73104283-bbb46b00-3efe-11ea-9966-50ad4981ef9e.png)
+![jsoningamehover](https://user-images.githubusercontent.com/25646709/73104296-bfe08880-3efe-11ea-971b-e4329e9db196.png)
