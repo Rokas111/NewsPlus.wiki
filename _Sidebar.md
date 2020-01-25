@@ -1,3 +1,7 @@
+[Home](https://github.com/Rokas111/NewsPlus/wiki)
+
+# Configs
+
 # Configs
 
 [News Config](https://github.com/Rokas111/NewsPlus/wiki/News-Config)
