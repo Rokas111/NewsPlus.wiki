@@ -4,7 +4,7 @@ First type in the config name you want your item to have:
 
 ![itemname](https://user-images.githubusercontent.com/25646709/73111252-5d918300-3f12-11ea-9eae-18751571d983.PNG)
 
-`Material` - Set the material of the item. You can find latest mc version material names here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+`Material` - Set the material of the item. You can find latest mc version material names [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 
 `Amount` - Set the amount of the item.
 
@@ -16,7 +16,7 @@ First type in the config name you want your item to have:
 
 `Lore` - Set the description of the item.
 
-`Signature` - Set a signature for the item so it can be used in a GUI.
+`Signature` - Set a signature for the item so it can be used in a GUI. They can be found [here](https://github.com/Rokas111/NewsPlus/wiki/Item-Signatures)
 
 
 
