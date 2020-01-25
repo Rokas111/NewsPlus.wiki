@@ -1,24 +1,24 @@
-[Home](https://github.com/Rokas111/NewsPlus/wiki)
+* [Home](https://github.com/Rokas111/NewsPlus/wiki)
 
 # Commands
 
-[Commands](https://github.com/Rokas111/NewsPlus/wiki/Commands)
+* [Commands](https://github.com/Rokas111/NewsPlus/wiki/Commands)
 
-[Permissions](https://github.com/Rokas111/NewsPlus/wiki/Permissions)
+* [Permissions](https://github.com/Rokas111/NewsPlus/wiki/Permissions)
 
 # Configs
 
-[News Config](https://github.com/Rokas111/NewsPlus/wiki/News-Config)
+* [News Config](https://github.com/Rokas111/NewsPlus/wiki/News-Config)
 
-[Item Config](https://github.com/Rokas111/NewsPlus/wiki/Item-Config)
+* [Item Config](https://github.com/Rokas111/NewsPlus/wiki/Item-Config)
 
-[Gui Config](https://github.com/Rokas111/NewsPlus/wiki/Gui-Config)
+* [Gui Config](https://github.com/Rokas111/NewsPlus/wiki/Gui-Config)
 
-[Book Config](https://github.com/Rokas111/NewsPlus/wiki/Book-Config)
+* [Book Config](https://github.com/Rokas111/NewsPlus/wiki/Book-Config)
 
-[Text Config](https://github.com/Rokas111/NewsPlus/wiki/Text-Config)
+* [Text Config](https://github.com/Rokas111/NewsPlus/wiki/Text-Config)
 
-[Messages Config](https://github.com/Rokas111/NewsPlus/wiki/Messages-Config)
+* [Messages Config](https://github.com/Rokas111/NewsPlus/wiki/Messages-Config)
 
 # Support
 
