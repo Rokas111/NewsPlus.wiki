@@ -14,6 +14,6 @@
 
 # Support
 
-[Compatibility](https://github.com/Rokas111/NewsPlus/wiki/Compatibility)
+* [Compatibility](https://github.com/Rokas111/NewsPlus/wiki/Compatibility)
 
-[Support](https://github.com/Rokas111/NewsPlus/wiki/Support)
+* [Support](https://github.com/Rokas111/NewsPlus/wiki/Support)
