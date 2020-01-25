@@ -36,6 +36,10 @@
 
 * [Creating JSON Text](https://github.com/Rokas111/NewsPlus/wiki/Creating-JSON-text)
 
+### **In-Game:**
+
+* [In-Game Customization](https://github.com/Rokas111/NewsPlus/wiki/In-Game-Customization)
+
 # Support
 
 * [Compatibility](https://github.com/Rokas111/NewsPlus/wiki/Compatibility)
