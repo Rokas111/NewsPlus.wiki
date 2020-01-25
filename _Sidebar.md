@@ -10,6 +10,10 @@
 
 # Configuring
 
+### **News Pages:**
+
+* [Creating A News Page](https://github.com/Rokas111/NewsPlus/wiki/Creating-A-News-Page)
+
 ### **Books:**
 
 * [Creating A Book](https://github.com/Rokas111/NewsPlus/wiki/Creating-A-Book)
@@ -28,9 +32,9 @@
 
 ### **Messages:**
 
-* [Creating An Item](https://github.com/Rokas111/NewsPlus/wiki/Creating-An-Item)
+* [Configuring Messages](https://github.com/Rokas111/NewsPlus/wiki/Configuring-Messages)
 
-* [Item Signatures](https://github.com/Rokas111/NewsPlus/wiki/Item-Signatures)
+* [Creating JSON Text](https://github.com/Rokas111/NewsPlus/wiki/Creating-JSON-text)
 
 # Support
 
