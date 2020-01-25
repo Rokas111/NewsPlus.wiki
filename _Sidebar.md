@@ -1,6 +1,10 @@
 [Home](https://github.com/Rokas111/NewsPlus/wiki)
 
-# Configs
+# Commands
+
+[Commands](https://github.com/Rokas111/NewsPlus/wiki/Commands)
+
+[Permissions](https://github.com/Rokas111/NewsPlus/wiki/Permissions)
 
 # Configs
 
