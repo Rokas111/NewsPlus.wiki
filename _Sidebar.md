@@ -6,7 +6,7 @@
 
 * [Permissions](https://github.com/Rokas111/NewsPlus/wiki/Permissions)
 
-# Configs
+# Configuring
 
 * [News Config](https://github.com/Rokas111/NewsPlus/wiki/News-Config)
 
