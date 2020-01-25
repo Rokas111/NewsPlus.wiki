@@ -11,3 +11,9 @@
 [Text Config](https://github.com/Rokas111/NewsPlus/wiki/Text-Config)
 
 [Messages Config](https://github.com/Rokas111/NewsPlus/wiki/Messages-Config)
+
+# Support
+
+[Compatibility](https://github.com/Rokas111/NewsPlus/wiki/Compatibility)
+
+[Support](https://github.com/Rokas111/NewsPlus/wiki/Support)
