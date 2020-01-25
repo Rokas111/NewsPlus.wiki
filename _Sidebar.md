@@ -1,5 +1,7 @@
 [Home](https://github.com/Rokas111/NewsPlus/wiki)
 
+[FAQ](https://github.com/Rokas111/NewsPlus/wiki/FAQ)
+
 # Commands
 
 * [Commands](https://github.com/Rokas111/NewsPlus/wiki/Commands)
