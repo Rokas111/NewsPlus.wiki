@@ -17,7 +17,6 @@ First type in the config name you want your GUI to have:
 # Examples
 
 ### In GUI Config
- config:
 
 ![guiexample](https://user-images.githubusercontent.com/25646709/73111914-e7dae680-3f14-11ea-88ba-148b2e8f8141.PNG)
 
