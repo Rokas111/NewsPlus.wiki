@@ -25,7 +25,6 @@ First type in the config name you want your item to have:
 # Examples
 
 ### In Item Config
- config:
 
 ![itemexample](https://user-images.githubusercontent.com/25646709/73111265-66825480-3f12-11ea-911b-e3584966a77a.PNG)
 
