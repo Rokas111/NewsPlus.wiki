@@ -15,7 +15,6 @@ If you want the text to be clickable type `click:` then type `value` put in eith
 # Examples
 
 ### In JSON Config
- config:
 
 ![jsonexample](https://user-images.githubusercontent.com/25646709/73104205-9162ad80-3efe-11ea-9a85-426ef2ba0d99.PNG)
 
