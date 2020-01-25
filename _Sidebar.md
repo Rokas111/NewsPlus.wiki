@@ -1,6 +1,6 @@
-[Home](https://github.com/Rokas111/NewsPlus/wiki)
+### [Home](https://github.com/Rokas111/NewsPlus/wiki)
 
-[FAQ](https://github.com/Rokas111/NewsPlus/wiki/FAQ)
+### [FAQ](https://github.com/Rokas111/NewsPlus/wiki/FAQ)
 
 # Commands
 
@@ -13,6 +13,24 @@
 ### **Books:**
 
 * [Creating A Book](https://github.com/Rokas111/NewsPlus/wiki/Creating-A-Book)
+
+### **GUIs:**
+
+* [Creating A GUI](https://github.com/Rokas111/NewsPlus/wiki/Creating-A-GUI)
+
+* [GUI Tags](https://github.com/Rokas111/NewsPlus/wiki/GUI-Tags)
+
+### **Items:**
+
+* [Creating An Item](https://github.com/Rokas111/NewsPlus/wiki/Creating-An-Item)
+
+* [Item Signatures](https://github.com/Rokas111/NewsPlus/wiki/Item-Signatures)
+
+### **Messages:**
+
+* [Creating An Item](https://github.com/Rokas111/NewsPlus/wiki/Creating-An-Item)
+
+* [Item Signatures](https://github.com/Rokas111/NewsPlus/wiki/Item-Signatures)
 
 # Support
 
