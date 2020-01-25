@@ -10,7 +10,7 @@ First type in the config name you want your GUI to have:
 
 `slots` - Set the item in each slot of the GUI. Enter the item name from the items config.
 
-`slottags` - Set a tag to a certain GUI slot.
+`slottags` - Set a tag to a certain GUI slot. All of the slot-tags can be found [here](https://github.com/Rokas111/NewsPlus/wiki/GUI-Tags)
 
 ![guiexample](https://user-images.githubusercontent.com/25646709/73111914-e7dae680-3f14-11ea-88ba-148b2e8f8141.PNG)
 
