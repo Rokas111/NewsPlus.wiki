@@ -1,4 +1,4 @@
-* [Home](https://github.com/Rokas111/NewsPlus/wiki)
+[Home](https://github.com/Rokas111/NewsPlus/wiki)
 
 # Commands
 
