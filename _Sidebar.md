@@ -10,7 +10,7 @@
 
 # Configuring
 
-**Books:**
+### **Books:**
 
 * [Creating A Book](https://github.com/Rokas111/NewsPlus/wiki/Creating-A-Book)
 
