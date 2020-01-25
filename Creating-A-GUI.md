@@ -1,34 +1,26 @@
 # Explanation
 
-First type in the config name you want your item to have:
+First type in the config name you want your GUI to have:
 
-![itemname](https://user-images.githubusercontent.com/25646709/73111252-5d918300-3f12-11ea-9eae-18751571d983.PNG)
+![guiname](https://user-images.githubusercontent.com/25646709/73111915-ea3d4080-3f14-11ea-845c-25f3ddfe8603.PNG)
 
-`Material` - Set the material of the item. You can find latest mc version material names here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+`title` - Set the title of the GUI.
 
-`Amount` - Set the amount of the item.
+`size` - Set the size of the GUI. The size must be lower than 54 and be dividable by 9.
 
-`Durability` - Set the special id of the item. If you don't want the item to have a special id leave it at 0
+`slots` - Set the item in each slot of the GUI. Enter the item name from the items config.
 
-`Enchanted` - Set if the item will be enchanted.
+`slottags` - Set a tag to a certain GUI slot.
 
-`Name` - Set the item name.
-
-`Lore` - Set the description of the item.
-
-`Signature` - Set a signature for the item so it can be used in a GUI.
-
-
-
-![itemexample](https://user-images.githubusercontent.com/25646709/73111265-66825480-3f12-11ea-911b-e3584966a77a.PNG)
+![guiexample](https://user-images.githubusercontent.com/25646709/73111914-e7dae680-3f14-11ea-88ba-148b2e8f8141.PNG)
 
 # Examples
 
-### In Item Config
+### In GUI Config
  config:
 
-![itemexample](https://user-images.githubusercontent.com/25646709/73111265-66825480-3f12-11ea-911b-e3584966a77a.PNG)
+![guiexample](https://user-images.githubusercontent.com/25646709/73111914-e7dae680-3f14-11ea-88ba-148b2e8f8141.PNG)
 
 ### In-Game:
 
-![itemingame](https://user-images.githubusercontent.com/25646709/73111259-61bda080-3f12-11ea-83ce-9c3bc4882e75.png)
+![guiingame](https://user-images.githubusercontent.com/25646709/73111983-39837100-3f15-11ea-82e0-061cdfd0463e.png)
