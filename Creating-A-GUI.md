@@ -6,7 +6,7 @@ First type in the config name you want your GUI to have:
 
 `title` - Set the title of the GUI.
 
-`size` - Set the size of the GUI. The size must be lower than 54 and be dividable by 9.
+`size` - Set the size of the GUI. The size can't be higher than 54 and must be dividable by 9.
 
 `slots` - Set the item in each slot of the GUI. Enter the item name from the items config.
 
