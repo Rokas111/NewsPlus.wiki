@@ -4,15 +4,15 @@ Welcome to the **News+** wiki! News+ is a free spigot plugin project which allow
 
 # Commands
 
-[Commands](https://github.com/Rokas111/NewsPlus/wiki/Commands)
+* [Commands](https://github.com/Rokas111/NewsPlus/wiki/Commands)
 
-[Permissions](https://github.com/Rokas111/NewsPlus/wiki/Permissions)
+* [Permissions](https://github.com/Rokas111/NewsPlus/wiki/Permissions)
 
 # Support
 
-[Support](https://github.com/Rokas111/NewsPlus/wiki/Support)
+* [Support](https://github.com/Rokas111/NewsPlus/wiki/Support)
 
-[Compatibility](https://github.com/Rokas111/NewsPlus/wiki/Compatibility)
+* [Compatibility](https://github.com/Rokas111/NewsPlus/wiki/Compatibility)
 
 # Configuring
 
