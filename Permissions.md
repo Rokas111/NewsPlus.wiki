@@ -45,3 +45,7 @@ Allows you to use **/news edit**
 # News+.news.books
 Allows you to use **/news books**
 ***
+
+# News+.news.guis
+Allows you to use **/news guis**
+***
