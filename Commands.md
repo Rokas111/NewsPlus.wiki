@@ -70,4 +70,8 @@
 
 ***
 
+**/news guis** - Shows all GUIs in the GUI config.
+
+***
+
 **/news items** - Shows all items in the items config.
