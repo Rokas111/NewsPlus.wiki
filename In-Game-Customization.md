@@ -36,7 +36,7 @@ Type in `/news addgui [GUIName] [GUISize] [GUITitle]` with the name,size,title y
 
 ### Seeing GUIs in-game:
 
-Type in `/news guis` too see all the guis from the guis config in-game
+Type in `/news guis` too see all the guis from the GUI config in-game
 
 # Items:
 
