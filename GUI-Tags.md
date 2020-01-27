@@ -19,3 +19,10 @@
 
 **Description:** Replaces slots that are with this tag with the items in the items config.
 
+# /news guis GUI
+
+### `guislot:`
+
+
+**Description:** Replaces slots that are with this tag with the guis in the guis config.
+
