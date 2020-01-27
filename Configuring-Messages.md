@@ -40,6 +40,12 @@
 
 `book_gui` - Configure the Books GUI.
 
+# /News guis:
+
+`no_guis` - Configure the error message when there are no guis in the GUI config.
+
+`display_gui` - Configure the GUI.
+
 # /News addbook:
 
 `wrong_usage_add_book` - Configure the error message when the player types in the wrong usage of this sub-command.
