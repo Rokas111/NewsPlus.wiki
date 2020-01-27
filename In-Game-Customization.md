@@ -34,6 +34,10 @@ Type in `/news addbook [BookName]` with the name you want your book to have. You
 
 Type in `/news addgui [GUIName] [GUISize] [GUITitle]` with the name,size,title you want your GUI to have. The size must be dividable by 9
 
+### Seeing GUIs in-game:
+
+Type in `/news guis` too see all the guis from the guis config in-game
+
 # Items:
 
 ### Adding An Item:
